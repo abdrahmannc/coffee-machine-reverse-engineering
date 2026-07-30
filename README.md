@@ -1,2 +1,33 @@
 # coffee-machine-reverse-engineering
 Exploring the internals of a broken coffee machine: PCB inspection, component identification, and future reverse engineering.
+# Coffee Machine PCB Reverse Engineering
+
+## Status
+🟡 Pending - waiting for proper equipment
+
+## Description
+This project documents the investigation and reverse engineering of a faulty coffee machine PCB.
+
+The machine stopped working. 
+
+The PCB was removed and visually inspected to identify possible failure points and understand the hardware architecture.
+
+## Current observations
+- PCB opened and photographed
+- Components documented
+- Initial visual inspection completed
+- No electrical measurements performed yet
+
+## Pending tasks
+- Measure power supply rails
+- Check voltage regulators
+- Identify MCU and peripheral ICs
+- Trace PCB connections
+- Create partial schematic
+- Diagnose failure cause
+
+## Required equipment
+- Multimeter
+- Soldering equipment
+- Oscilloscope (if needed)
+- Logic analyzer (optional)
