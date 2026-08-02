@@ -41,3 +41,9 @@ This parts maybe demaged
 
 <img width="2521" height="4032" alt="mcu-pcb-smd" src="https://github.com/user-attachments/assets/d6c7bfbb-e4cf-487a-80bf-3d8937557014" />
 
+<br>
+
+---
+## Plan B (Fallback Strategy):
+If component-level repair proves unfeasible or economically unviable due to the extent of the damage, the project will pivot to a Component Harvesting approach. Usable parts—such as water pumps, relays, and sensors—will be salvaged and repurposed for future DIY electronics and automation projects.
+
