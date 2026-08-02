@@ -32,5 +32,12 @@ The PCB was removed and visually inspected to identify possible failure points a
 - Oscilloscope (if needed)
 - Logic analyzer (optional)
 
+---
 
 <img width="2337" height="3884" alt="pcb_mcu" src="https://github.com/user-attachments/assets/33b34ee3-328c-417a-8dda-e049f34c3815" />
+
+---
+This parts maybe demaged
+
+<img width="2521" height="4032" alt="mcu-pcb-smd" src="https://github.com/user-attachments/assets/d6c7bfbb-e4cf-487a-80bf-3d8937557014" />
+
