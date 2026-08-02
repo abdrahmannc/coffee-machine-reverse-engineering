@@ -31,3 +31,6 @@ The PCB was removed and visually inspected to identify possible failure points a
 - Soldering equipment
 - Oscilloscope (if needed)
 - Logic analyzer (optional)
+
+
+<img width="2337" height="3884" alt="pcb_mcu" src="https://github.com/user-attachments/assets/33b34ee3-328c-417a-8dda-e049f34c3815" />
